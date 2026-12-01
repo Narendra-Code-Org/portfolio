@@ -14,8 +14,8 @@ export default function ProjectPage() {
       {p.status && <p className="mt-1 text-sm text-muted">{p.status}</p>}
       <p className="mt-4 text-lg text-muted">{p.summary}</p>
       <div className="mt-5 flex gap-5 text-sm font-semibold text-accent">
-        {p.github && <a href={p.github} className="hover:underline">Source code</a>}
-        {p.demo && <a href={p.demo} className="hover:underline">Live demo</a>}
+        {p.github && <a href={p.github} target="_blank" className="hover:underline">Source code</a>}
+        {p.demo && <a href={p.demo} target="_blank" className="hover:underline">Live demo</a>}
       </div>
       <p className="mt-6 text-sm text-muted">Built with {p.stack.join(", ")}</p>
       <ul className="mt-6 list-disc space-y-1 pl-5 marker:text-accent">

@@ -12,9 +12,9 @@ export default function Hero() {
         <p className="mt-4 text-sm text-muted">{profile.location}</p>
         <div className="mt-8 flex flex-wrap gap-3 text-sm">
           <Link to="/#projects" className="rounded bg-accent px-5 py-2.5 font-semibold text-white hover:opacity-90">See my projects</Link>
-          <a href={profile.resumeUrl} className="rounded border border-ink px-5 py-2.5 font-semibold hover:bg-ink hover:text-paper">Download resume</a>
-          <a href={profile.github} className="px-3 py-2.5 text-muted underline-offset-4 hover:text-ink hover:underline">GitHub</a>
-          <a href={profile.linkedin} className="px-3 py-2.5 text-muted underline-offset-4 hover:text-ink hover:underline">LinkedIn</a>
+          <a href={profile.resumeUrl} target="_blank" className="rounded border border-ink px-5 py-2.5 font-semibold hover:bg-ink hover:text-paper">Download resume</a>
+          <a href={profile.github} target="_blank" className="px-3 py-2.5 text-muted underline-offset-4 hover:text-ink hover:underline">GitHub</a>
+          <a href={profile.linkedin} target="_blank" className="px-3 py-2.5 text-muted underline-offset-4 hover:text-ink hover:underline">LinkedIn</a>
         </div>
       </div>
       <img 

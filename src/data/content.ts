@@ -45,7 +45,7 @@ export const projects: Project[] = [
       "A multi-agent AI system that turns YouTube videos into structured, interactive knowledge using LLMs and RAG.",
     highlights: ["Summarization", "Timestamp navigation", "Question answering over the video"],
     stack: ["Python", "FastAPI", "LangChain", "Ollama", "ChromaDB", "React.js", "SQLAlchemy"],
-    github: "https://github.com/NarendraReddy077", // [TODO] exact repo URL
+    github: "https://github.com/NarendraReddy077/youtube-video-summarizer",
     sections: [
       { title: "The problem", body: "[TODO] Why long videos are hard to skim, and who this helps." },
       { title: "How it works", body: "[TODO] Describe the agents (e.g. transcript, summarizer, Q&A) and the RAG flow with ChromaDB. Add an architecture diagram." },
@@ -64,7 +64,7 @@ export const projects: Project[] = [
       "Fully automated GitHub Actions CI/CD deployment",
     ],
     stack: ["Python", "AWS CDK", "FastAPI", "DynamoDB", "EventBridge", "S3", "CloudFront"],
-    github: "https://github.com/NarendraReddy077", // [TODO] exact repo URL
+    github: "https://github.com/NarendraReddy077/trending-news-telegram-bot",
     sections: [
       { title: "The problem", body: "[TODO] What you wanted to read daily and why existing options fell short." },
       { title: "Architecture", body: "[TODO] Walk through the flow: EventBridge schedule → Lambda → DynamoDB → Telegram. Add a diagram." },
@@ -83,7 +83,7 @@ export const projects: Project[] = [
       "Published on the VS Code Marketplace",
     ],
     stack: ["TypeScript", "VS Code Extension API", "Anthropic API", "OpenRouter"],
-    github: "https://github.com/NarendraReddy077", // [TODO] exact repo URL
+    github: "https://github.com/NarendraReddy077/commitsynth",
     demo: "https://marketplace.visualstudio.com/", // [TODO] your Marketplace listing URL
     status: "Live on the Marketplace",
     sections: [
@@ -113,7 +113,7 @@ export const experience: Job[] = [
   {
     role: "Software Engineer Intern",
     company: "Siemens Limited, Mumbai",
-    period: "May 2026 – October 2026", // [TODO] update if your internship was extended
+    period: "May 2026 – October 2026",
     bullets: [
       "Engineered an AI agent pipeline (LangGraph, LangChain, tool calling) that diagnoses BMS equipment faults end to end, collapsing a 5-step manual workflow into one automated sequence and cutting unnecessary equipment runtime and energy cost by up to 80% per incident.",
       "Automated rental calculation workflows, reducing manual Excel work by about 90%.",
